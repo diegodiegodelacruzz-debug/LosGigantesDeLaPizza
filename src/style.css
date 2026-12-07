@@ -406,3 +406,37 @@ footer .copyright { margin-top: 30px; font-size: 10px; color: #887970; }
   }
   .lightbox img { max-width: 76vw; max-height: 75vh; }
 }
+
+.business-hours {
+  max-width: 520px;
+  margin: 30px auto;
+  padding: 22px;
+  border: 1px solid #88612f;
+  border-radius: 8px;
+  background: linear-gradient(135deg,#1b0d0b,#080505);
+}
+.business-hours h3 {
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+.business-hours p {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 5px;
+  border-bottom: 1px solid #49332a;
+  color: #fff0dd;
+  font-size: 13px;
+}
+.business-hours strong { color: var(--gold); }
+.business-hours span { font-weight: 700; }
+footer .dc-credit {
+  margin-top: 15px;
+  color: #cbb9ac;
+  font-size: 12px;
+}
+footer .dc-credit a {
+  color: var(--gold);
+  font-weight: 900;
+  text-decoration: none;
+}

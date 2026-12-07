@@ -315,6 +315,11 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     <img src="${img('logo.jpg')}" alt="Los Gigantes de la Pizza" class="footer-logo">
     <h2>LOS GIGANTES DE LA PIZZA</h2>
     <p>Grandes sabores. Grandes momentos.</p>
+    <div class="business-hours">
+      <h3>HORARIOS DE ATENCIÓN</h3>
+      <p><strong>LUNES A SÁBADO</strong><span>08:00 a 00:00 hs</span></p>
+      <p><strong>DOMINGOS</strong><span>19:00 a 00:00 hs</span></p>
+    </div>
     <div class="contact-grid">
       <a href="${WA}" target="_blank" rel="noopener"><strong>WHATSAPP</strong>11 4054-9177</a>
       <a href="tel:49211236"><strong>TELÉFONO</strong>4921-1236</a>
@@ -325,6 +330,7 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
     </div>
     <p class="delivery">🛵 ¡HACEMOS DELIVERY!</p>
     <p class="copyright">© ${new Date().getFullYear()} Los Gigantes de la Pizza · Todos los derechos reservados.</p>
+    <p class="dc-credit">Página web creada por <a href="https://instagram.com/ddelacruzdigital" target="_blank" rel="noopener">DC DIGITAL</a></p>
   </footer>
 
   <a class="whatsapp-float" href="${WA}" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
